@@ -15,7 +15,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -o /app/noumena-api ./cmd/api
 
 # Stage 3 — Runtime
-FROM alpine:3.21
+FROM alpine:3.25
 RUN apk --no-cache add ca-certificates tzdata
 WORKDIR /app
 
